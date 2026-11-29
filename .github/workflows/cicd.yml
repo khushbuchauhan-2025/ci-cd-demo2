@@ -11,6 +11,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Print My Name
+        run: echo "Hello Khushbu Chauhan! CI Pipeline is running."
+
       - name: Checkout code
         uses: actions/checkout@v7
 
